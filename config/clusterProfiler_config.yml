@@ -33,7 +33,7 @@ analysis:
 
 runtime:
   dry_run: false
-  workers: -1
+  workers: 2   # capped for the parallel design runs (machine stability)
   future_globals_max_size_mb: 8000
   resume_if_complete: true
   force_rerun: true
