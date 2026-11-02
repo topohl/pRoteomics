@@ -200,7 +200,7 @@ run_one <- function(dataset) {
     expression = expression,
     metadata = metadata,
     dataset = dataset,
-    validate_e9_design = TRUE,
+    validate_e9_design = FALSE,   # alternative design run (3/4/2 or 3/3/2): the 3-per-group check does not apply
     fail_on_invalid = FALSE
   )
   summary <- make_summary(bundle, inputs)
