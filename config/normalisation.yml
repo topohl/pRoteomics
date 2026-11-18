@@ -1,6 +1,7 @@
-# DESIGN RERUN TREE (Analysis/proteomics_rerun_332, branch design-332-search2-2026-11-13): second DIA-NN search
-# delivered 2026-11-13 without A764 (286 runs), 3/3/2 design, re-imputed on 8 animals. Never a source for exports,
-# freezes, deposits or Exp9_manuscript imports, hence decision: pending below.
+# COMPLETE-CASE SENSITIVITY TREE (Analysis/proteomics_rerun_332_complete_case, branch design-332-search2-cc-2026-11-18):
+# the 8-animal rerun of Analysis/proteomics_rerun_332 (second DIA-NN search, A764 left out, 3/3/2, re-imputed on
+# 8 animals) with the complete-case centring, the sensitivity analysis to that tree's original centring. Never a
+# source for exports, freezes, deposits or Exp9_manuscript imports, hence decision: pending below.
 #
 # Per-sample centring applied by archive/01_preprocessing/01_impute.r after log2 and before the 70% missingness
 # filter and the down-shift imputation. This is the only setting that separates the two analysis versions: every
@@ -32,8 +33,8 @@
 
 # DECISION (Tobias, 2026-10-26): the original centring (all_observed_median) is the primary analysis and the
 # complete-case centring (complete_case_median) its sensitivity analysis.
-# This worktree (branch original-centring-2026-10-24) holds the primary version, regenerated with the corrected
-# pipeline of 8819a00 and its later fixes.
-sample_centring: all_observed_median
+# This worktree holds the complete-case version of the 8-animal rerun (Tobias, 2026-11-18: the 8-animal rerun is the
+# paper's proteomics, with a complete-case run as its sensitivity analysis).
+sample_centring: complete_case_median
 decision: pending
 approved_sample_centring: all_observed_median
