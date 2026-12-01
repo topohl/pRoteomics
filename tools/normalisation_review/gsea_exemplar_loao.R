@@ -14,7 +14,7 @@ BP <- BiocParallel::SnowParam(workers = 4); BiocParallel::bpstart(BP)        # s
 BiocParallel::register(BP, default = TRUE)
 N_PERM <- function(removed) if (removed == "none") 100000L else 10000L     # pipeline setting for the full data; 10^4 for leave-one-out
 ARCHIVE <- if (dir.exists("Q:/data")) "Q:" else
-  "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_archive_proteomics_pre_renormalisation_2026-10-19"
+  "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_pre_renormalisation_2026-10-19"
 REV <- file.path("results", "reviewer_audit", "normalisation_choice_2026-10-21")
 OUT <- file.path(REV, "gsea_exemplars"); dir.create(OUT, recursive = TRUE, showWarnings = FALSE)
 read_gct <- function(path) {

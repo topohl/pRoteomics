@@ -16,7 +16,7 @@
 
 suppressPackageStartupMessages({ library(readr); library(readxl); library(dplyr); library(tidyr); library(limma); library(matrixStats) })
 ARCHIVE <- if (dir.exists("Q:/data")) "Q:" else
-  "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_archive_proteomics_pre_renormalisation_2026-10-19"
+  "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_pre_renormalisation_2026-10-19"
 REV <- file.path("results", "reviewer_audit", "normalisation_choice_2026-10-21")
 OUT <- file.path(REV, "ca2slm"); dir.create(OUT, recursive = TRUE, showWarnings = FALSE)
 w <- function(x, name) write_csv(x, file.path(OUT, name), na = "")

@@ -31,7 +31,7 @@ versions:
   - sample_centring: all_observed_median
     role: primary (preserved earlier build)
     status: preserved
-    root: S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_archive_proteomics_pre_renormalisation_2026-10-19
+    root: S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_pre_renormalisation_2026-10-19
     manifest: SHA256_MANIFEST.csv
     files: 455556
     preserved_on: 2026-10-19
@@ -49,14 +49,14 @@ versions:
     export_bundle: exports/, results/manuscript and pride_submission in the working tree also still hold this version
     deposit_copy:
       # pride_submission/ is not part of the archive above; copied and hash-verified separately before any export rework
-      root: S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_archive_proteomics_pride_submission_2026-10-21
+      root: S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_pride_submission_2026-10-21
       manifest: SHA256_MANIFEST.csv
       files: 1309 (1309 match)
       preserved_on: 2026-10-21
   - sample_centring: complete_case_median
     role: sensitivity (preserved earlier build)
     status: preserved
-    root: S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_archive_proteomics_complete_case_2026-10-21
+    root: S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_complete_case_2026-10-21
     manifest: SHA256_MANIFEST.csv
     files: 465826 (465824 match; 2 Excel lock files copied but not verifiable); the review folder results/reviewer_audit/normalisation_choice_2026-10-21 is not part of it
     preserved_on: 2026-10-21
@@ -72,7 +72,7 @@ versions:
 # discovery audits (Proteome_state/stats, Behavior_coupling), the current-code reproduction of the original imputed
 # workbooks, and the code state. A read-only reference, never an input of the pipeline.
 review_copy:
-  root: S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_archive_proteomics_review_2026-10-22
+  root: S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_review_2026-10-22
   manifest: SHA256_MANIFEST.csv
   files: 479 (479 match)
   preserved_on: 2026-10-22

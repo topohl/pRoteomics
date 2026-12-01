@@ -9,7 +9,7 @@
 #
 # They read ONLY the historical root: PROTEOMICS_HISTORICAL_ROOT, or else the
 # preserved all_observed_median build declared in config/normalisation_versions.yml
-# (the hash-verified archive Analysis/_archive_proteomics_pre_renormalisation_2026-10-19).
+# (the hash-verified archive Analysis/.archive/_archive_proteomics_pre_renormalisation_2026-10-19).
 # Without an available root every test skips with the reason. Run with
 #
 #   Rscript -e 'testthat::test_dir("tests/historical")'

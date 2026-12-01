@@ -22,7 +22,7 @@ arg <- function(flag, default) { i <- match(flag, args); if (is.na(i) || i == le
 PART <- arg("--part", "all")
 if (identical(PART, "C2")) PART <- c("C", "C2")
 ARCHIVE <- if (dir.exists("Q:/data")) "Q:" else
-  "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_archive_proteomics_pre_renormalisation_2026-10-19"
+  "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_pre_renormalisation_2026-10-19"
 OUT <- file.path("results", "reviewer_audit", "normalisation_choice_2026-10-21", "validation")
 w <- function(x, name) write_csv(x, file.path(OUT, name), na = "")
 state <- readRDS(file.path(OUT, "validation_state.rds"))

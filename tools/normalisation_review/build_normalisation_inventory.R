@@ -20,7 +20,7 @@
 
 suppressPackageStartupMessages({ library(dplyr); library(readr); library(tidyr); library(purrr) })
 ARCHIVE <- if (dir.exists("Q:/results")) "Q:" else
-  "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_archive_proteomics_pre_renormalisation_2026-10-19"
+  "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_pre_renormalisation_2026-10-19"
 OUT <- file.path("results", "reviewer_audit", "normalisation_choice_2026-10-21", "inventory")
 dir.create(OUT, recursive = TRUE, showWarnings = FALSE)
 RERUN_START <- as.POSIXct("2026-10-19 12:00:00")
