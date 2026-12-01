@@ -26,7 +26,7 @@ suppressPackageStartupMessages({ library(WGCNA); library(dplyr); library(readr) 
 args <- commandArgs(trailingOnly = TRUE)
 arg <- function(flag, default) { i <- match(flag, args); if (is.na(i) || i == length(args)) default else args[[i + 1L]] }
 DATASETS <- { d <- arg("--dataset", "all"); if (identical(d, "all")) c("neuron_neuropil", "neuron_soma", "microglia") else d }
-OLD_ROOT <- arg("--old-root", "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_archive_proteomics_pre_renormalisation_2026-10-19")
+OLD_ROOT <- arg("--old-root", "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_pre_renormalisation_2026-10-19")
 enableWGCNAThreads(nThreads = as.integer(arg("--threads", "8")))
 
 build <- function(x, power) {

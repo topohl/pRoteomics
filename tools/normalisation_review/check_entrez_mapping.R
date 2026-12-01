@@ -17,7 +17,7 @@
 suppressPackageStartupMessages({ library(dplyr); library(readr); library(clusterProfiler); library(org.Mm.eg.db) })
 args <- commandArgs(TRUE); ALT <- args[1]; dir.create(ALT, recursive = TRUE, showWarnings = FALSE)
 ARCHIVE <- if (dir.exists("Q:/data")) "Q:" else
-  "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_archive_proteomics_pre_renormalisation_2026-10-19"
+  "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_pre_renormalisation_2026-10-19"
 OUT <- file.path("results", "reviewer_audit", "normalisation_choice_2026-10-21", "entrez_mapping_check"); dir.create(OUT, recursive = TRUE, showWarnings = FALSE)
 STATE <- list(original = function(ds) file.path(ARCHIVE, "data", "processed", "06_modules_WGCNA", "01_WGCNA", ds, "wgcna_final_model_state.rds"),
               new = function(ds) file.path("results", "wgcna", "build_wgcna_modules", ds, "models", "wgcna_final_model_state.rds"))
