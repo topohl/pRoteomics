@@ -325,7 +325,7 @@ rmod <- rd(RB, "module_rule_classes.csv"); rsm <- rd(RB, "supermodule_rule_class
 # This workbook joins tables of the 2026-10-22 review by supermodule ID. The cut-height rule of 2026-10-26 merged and
 # renumbered supermodules, so the workbook is not rewritten while the IDs differ (current labels and the ID map:
 # Proteomics_WGCNA_module_labels.xlsx and annotation_review/label_changes_2026-10-23.csv).
-sm22 <- read_csv(file.path("S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_archive_proteomics_review_2026-10-22",
+sm22 <- read_csv(file.path("S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_review_2026-10-22",
                            "results/reviewer_audit/normalisation_choice_2026-10-21/annotation_review/rule_based/supermodule_rule_classes.csv"), show_col_types = FALSE)
 sm_key <- function(d) sort(paste(d$version, d$dataset, d$SupermoduleID, d$member_modules))
 ids_moved <- !identical(sm_key(rsm), sm_key(sm22))
@@ -334,7 +334,7 @@ rules <- yaml::read_yaml(file.path(RB, "rules.yml"))
 disp <- rd(ANN, "displayed_labels.csv") |> select(dataset, entity_id, displayed_label)
 VLAB <- c(original = "original centring (median of all observed values)", new = "complete-case centring (median of proteins quantified in every sample)")
 old_labels <- bind_rows(lapply(names(CMP), function(ds) {
-  s <- readRDS(file.path(if (dir.exists("Q:/data")) "Q:" else "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_archive_proteomics_pre_renormalisation_2026-10-19",
+  s <- readRDS(file.path(if (dir.exists("Q:/data")) "Q:" else "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_pre_renormalisation_2026-10-19",
                          "data", "processed", "06_modules_WGCNA", "01_WGCNA", ds, "wgcna_final_model_state.rds"))
   a <- as.data.frame(s$WGCNA_modules_long) |> distinct(entity_id = ModuleID, auto = ModuleLabel_Final) |> mutate(dataset = ds, level = "module")
   f <- file.path("config", "wgcna_labels", "reference_pre_renormalisation_2026-10-19", paste0(ds, ".csv"))
@@ -565,7 +565,7 @@ stale_outside_ledger <- if (!is.null(inv)) paste(unique(sub("[.][Rr]$", "", base
 # Archive and test evidence, read from the files the Checks sheet cites
 # absolute: the repository is usually opened through subst P:, where ".." of the root is the root itself
 ANALYSIS_DIR <- "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis"
-ARCH <- setNames(file.path(ANALYSIS_DIR, c("_archive_proteomics_pre_renormalisation_2026-10-19", "_archive_proteomics_complete_case_2026-10-21",
+ARCH <- setNames(file.path(ANALYSIS_DIR, ".archive", c("_archive_proteomics_pre_renormalisation_2026-10-19", "_archive_proteomics_complete_case_2026-10-21",
                                            "_archive_proteomics_pride_submission_2026-10-21")), c("original", "new", "pride"))
 stopifnot(all(file.exists(file.path(ARCH[c("new", "pride")], "SHA256_MANIFEST.csv"))))
 man_status <- function(a) { f <- file.path(a, "SHA256_MANIFEST.csv"); if (!file.exists(f)) return(NULL)
