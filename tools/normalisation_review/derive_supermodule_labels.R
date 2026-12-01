@@ -22,7 +22,7 @@
 
 suppressPackageStartupMessages({ library(dplyr); library(readr) })
 REV <- file.path("results", "reviewer_audit", "normalisation_choice_2026-10-21"); ANN <- file.path(REV, "annotation_review"); RB <- file.path(ANN, "rule_based")
-PREV <- "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_archive_proteomics_review_2026-10-22/results/reviewer_audit/normalisation_choice_2026-10-21/annotation_review/rule_based/labels.tsv"
+PREV <- "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_review_2026-10-22/results/reviewer_audit/normalisation_choice_2026-10-21/annotation_review/rule_based/labels.tsv"
 STYLE <- "Spelling unified across labels: GO term words without added hyphens, and GO's spelling 'signaling'."
 MODULE_FIXES <- tribble(~version, ~dataset, ~entity_id, ~label, ~summary,
   "new", "neuron_soma", "WGCNA_m08", "Synapse organization/actin cytoskeleton organization-enriched",

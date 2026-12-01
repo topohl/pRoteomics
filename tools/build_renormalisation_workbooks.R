@@ -23,8 +23,8 @@ OUT <- arg("--out", path_results("reviewer_audit", "renormalisation_2026-10-19",
 dir.create(OUT, recursive = TRUE, showWarnings = FALSE)
 # The archive root is long enough to push some files past R's 260-character path limit on this
 # host; `subst Q: <archive>` gives a short alias, used when present.
-ARCHIVE <- if (dir.exists("Q:/results")) "Q:" else "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_archive_proteomics_pre_renormalisation_2026-10-19"
-SUPERSEDED <- "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_superseded_proteomics_inputs_2026-10-19"
+ARCHIVE <- if (dir.exists("Q:/results")) "Q:" else "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_pre_renormalisation_2026-10-19"
+SUPERSEDED <- "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_superseded_proteomics_inputs_2026-10-19"
 DATASETS <- c(neuron_neuropil = "Neuronal neuropil", neuron_soma = "Neuronal soma", microglia = "Microglia")
 FDR_CUT <- 0.05
 

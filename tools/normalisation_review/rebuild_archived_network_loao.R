@@ -13,7 +13,7 @@ args <- commandArgs(TRUE); ds <- args[1]
 th <- if ("--threads" %in% args) as.integer(args[match("--threads", args) + 1L]) else 8L
 enableWGCNAThreads(nThreads = th)
 ARCHIVE <- if (dir.exists("Q:/data")) "Q:" else
-  "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_archive_proteomics_pre_renormalisation_2026-10-19"
+  "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_pre_renormalisation_2026-10-19"
 cache <- path_results("reviewer_audit", "normalisation_choice_2026-10-21", "validation", "wgcna_builds")
 so <- readRDS(file.path(ARCHIVE, "data", "processed", "06_modules_WGCNA", "01_WGCNA", ds, "wgcna_final_model_state.rds"))
 x <- as.matrix(so$expression.data); storage.mode(x) <- "double"

@@ -4,7 +4,7 @@
 # compares logFC, t, P and adjusted P with the ARCHIVED ProTigy output, contrast by contrast. Read-only; writes
 # validation/limma_vs_protigy.csv.  USAGE  Rscript tools/normalisation_review/compare_limma_protigy.R
 suppressPackageStartupMessages({ library(limma); library(dplyr); library(readr) })
-ARCHIVE <- if (dir.exists("Q:/data")) "Q:" else "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_archive_proteomics_pre_renormalisation_2026-10-19"
+ARCHIVE <- if (dir.exists("Q:/data")) "Q:" else "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_pre_renormalisation_2026-10-19"
 OUT <- file.path("results", "reviewer_audit", "normalisation_choice_2026-10-21", "validation")
 LABEL <- c(neuron_neuropil = "neuropil", neuron_soma = "soma", microglia = "microglia")
 read_gct <- function(path) {
