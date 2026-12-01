@@ -18,7 +18,7 @@
 suppressPackageStartupMessages({ library(dplyr); library(readr); library(tidyr); library(org.Mm.eg.db) })
 source(file.path("R", "paths.R")); source(repo_path("R", "manuscript_go_theme_utils.R"))
 ARCHIVE <- if (dir.exists("Q:/data")) "Q:" else
-  "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/_archive_proteomics_pre_renormalisation_2026-10-19"
+  "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_pre_renormalisation_2026-10-19"
 # The original network: the original-centring regeneration on the corrected code (2026-10-24/25; worktree
 # Analysis/proteomics_original, subst R:). Its membership equals the archive; module GO uses the same annotation
 # and term-size limits as the complete-case network.
