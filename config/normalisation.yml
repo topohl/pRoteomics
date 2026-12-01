@@ -11,7 +11,7 @@
 #   all_observed_median    median of all observed values of the sample: the PRIMARY analysis. Regenerated on the
 #                          corrected code in Analysis/proteomics_original (branch original-centring-2026-10-24);
 #                          module membership and imputed values equal the hash-verified analysis before 2026-10-19
-#                          (Analysis/_archive_proteomics_pre_renormalisation_2026-10-19)
+#                          (Analysis/.archive/_archive_proteomics_pre_renormalisation_2026-10-19)
 #   complete_case_median   median of the proteins quantified in every sample of the compartment: the SENSITIVITY
 #                          analysis, in Analysis/proteomics (branch renormalisation-2026-10-19)
 #
