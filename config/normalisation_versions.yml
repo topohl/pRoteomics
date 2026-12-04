@@ -13,14 +13,14 @@
 
 # Decision (Tobias, 2026-10-26): all_observed_median is the primary analysis, complete_case_median its sensitivity
 # analysis (config/normalisation.yml); approved for the eight-animal analysis on 2026-11-21. The nine-animal builds on
-# the first DIA-NN search were made on branch renormalisation-2026-10-19 (kept as tag archive/renormalisation-2026-10-19)
-# and the local branch original-centring-2026-10-24; the entries below are the preserved earlier builds.
+# the first DIA-NN search are kept as the tags archive/original-centring-2026-10-24 (primary) and
+# archive/renormalisation-2026-10-19 (complete-case); the entries below are the preserved earlier builds.
 current:
   decided_on: 2026-11-21
   primary:
     sample_centring: all_observed_median
     tree: S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/proteomics_rerun_332
-    branch: main (checked out as design-332-search2-2026-11-13)
+    branch: main
     built: 2026-11-15 to 2026-11-23; eight animals (3 CON, 3 RES, 2 SUS), second DIA-NN search
   sensitivity:
     sample_centring: complete_case_median
@@ -61,7 +61,7 @@ versions:
     manifest: SHA256_MANIFEST.csv
     files: 465826 (465824 match; 2 Excel lock files copied but not verifiable); the review folder results/reviewer_audit/normalisation_choice_2026-10-21 is not part of it
     preserved_on: 2026-10-21
-    code: branch renormalisation-2026-10-19 (uncommitted); patch against b478a13 and the untracked code files in root/code
+    code: the renormalisation-2026-10-19 line (tag archive/renormalisation-2026-10-19), uncommitted at the time; patch against b478a13 and the untracked code files in root/code
     labels: provisional (PROTEOMICS_WGCNA_LABEL_MODE=provisional) until reviewed labels are promoted
     imputed_workbook_sha256:
       - 8150a79f44a5e3c3e7ac4a587c95d83f09ac13ed1be98b66db343c176c24fde3
@@ -79,4 +79,4 @@ review_copy:
   preserved_on: 2026-10-22
   contents: results/reviewer_audit/normalisation_choice_2026-10-21, Proteome_state/stats, Behavior_coupling/{stats,figures},
     external/reproduction (C:/Users/topohl/Documents/proteomics_renorm_refreeze_2026-10-19/reproduction)
-  code: branch renormalisation-2026-10-19 (uncommitted); patch against b478a13 and 30 untracked code files in root/code
+  code: the renormalisation-2026-10-19 line (tag archive/renormalisation-2026-10-19), uncommitted at the time; patch against b478a13 and 30 untracked code files in root/code
