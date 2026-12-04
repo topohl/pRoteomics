@@ -1,6 +1,6 @@
-# PRIMARY PROTEOMICS TREE OF THE PAPER (Analysis/proteomics_rerun_332, branch main): the
+# PRIMARY PROTEOMICS TREE OF THE PAPER (Analysis/proteomics_trees/proteomics_rerun_332, branch main): the
 # facility's second DIA-NN search, delivered 2026-11-13 without A764, eight animals (3 CON, 3 RES, 2 SUS), re-imputed on
-# the eight animals. The nine-animal tree on the first search (Analysis/proteomics_original) is the earlier analysis.
+# the eight animals. The nine-animal tree on the first search (Analysis/proteomics_trees/old/proteomics_original) is the earlier analysis.
 #
 # Per-sample centring applied by archive/01_preprocessing/01_impute.r after log2 and before the 70% missingness
 # filter and the down-shift imputation. This is the only setting that separates the two analysis versions: every
@@ -9,7 +9,7 @@
 #
 #   all_observed_median    median of all observed values of the sample: the PRIMARY analysis (this tree)
 #   complete_case_median   median of the proteins quantified in every sample of the compartment: the SENSITIVITY
-#                          analysis, for the same eight animals in Analysis/proteomics_rerun_332_complete_case
+#                          analysis, for the same eight animals in Analysis/proteomics_trees/proteomics_rerun_332_complete_case
 #                          (branch design-332-search2-cc-2026-11-18)
 #
 # The impute step stamps the version it wrote (data/processed/01_preprocessing/impute/normalisation_stamp.yml). The

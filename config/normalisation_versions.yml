@@ -19,12 +19,12 @@ current:
   decided_on: 2026-11-21
   primary:
     sample_centring: all_observed_median
-    tree: S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/proteomics_rerun_332
+    tree: S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/proteomics_trees/proteomics_rerun_332
     branch: main
     built: 2026-11-15 to 2026-11-23; eight animals (3 CON, 3 RES, 2 SUS), second DIA-NN search
   sensitivity:
     sample_centring: complete_case_median
-    tree: S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/proteomics_rerun_332_complete_case
+    tree: S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/proteomics_trees/proteomics_rerun_332_complete_case
     branch: design-332-search2-cc-2026-11-18
     built: 2026-11-18 to 2026-11-21; the same eight animals and search
 

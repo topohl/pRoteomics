@@ -20,10 +20,10 @@ source(file.path("R", "paths.R")); source(repo_path("R", "manuscript_go_theme_ut
 ARCHIVE <- if (dir.exists("Q:/data")) "Q:" else
   "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/.archive/_archive_proteomics_pre_renormalisation_2026-10-19"
 # The original network: the original-centring regeneration on the corrected code (2026-10-24/25; worktree
-# Analysis/proteomics_original, subst R:). Its membership equals the archive; module GO uses the same annotation
+# Analysis/proteomics_trees/old/proteomics_original, subst R:). Its membership equals the archive; module GO uses the same annotation
 # and term-size limits as the complete-case network.
 ORIG <- Sys.getenv("PROTEOMICS_ORIGINAL_ROOT", unset = if (dir.exists("R:/results")) "R:" else
-  "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/proteomics_original")
+  "S:/Lab_Member/Tobi/Experiments/Exp9_Social-Stress/Analysis/proteomics_trees/old/proteomics_original")
 REV <- file.path("results", "reviewer_audit", "normalisation_choice_2026-10-21")
 RB <- file.path(REV, "annotation_review", "rule_based"); OUT <- file.path(REV, "original_assessment")
 DATASETS <- c("neuron_neuropil", "neuron_soma", "microglia")
