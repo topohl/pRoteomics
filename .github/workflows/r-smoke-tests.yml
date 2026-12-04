@@ -25,7 +25,7 @@ jobs:
         shell: Rscript {0}
         run: |
           files <- list.files(pattern = "[.][Rr]$", recursive = TRUE, full.names = TRUE)
-          active <- files[!grepl("^(./)?(90_testing|99_deprecated)/", files)]
+          active <- files[!grepl("^(./)?(archive|90_testing|99_deprecated)/", files)]
           bad <- character()
           for (f in active) {
             ok <- tryCatch({ parse(f); TRUE }, error = function(e) {

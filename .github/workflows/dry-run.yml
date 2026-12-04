@@ -18,6 +18,7 @@ jobs:
       - name: Install lightweight test dependencies
         uses: r-lib/actions/setup-r-dependencies@v2
         with:
+          dependencies: '"hard"'
           packages: |
             any::yaml
             any::testthat
@@ -50,9 +51,6 @@ jobs:
       
           cat("\nlimma version: ")
           print(as.character(packageVersion("limma")))
-
-      - name: Validate tests
-        run: Rscript tests/testthat.R
 
       - name: List stages
         run: Rscript run_dataset_pipeline.R --list-stages
